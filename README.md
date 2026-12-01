@@ -1,7 +1,5 @@
 # Arkadiy Osipov
 
-**Financial Analyst | FP&A, Python, SQL**
-
 I'm a financial analyst at VTB Group. Most of my work is FP&A, and I automate as much of it as I can with Python and SQL.
 
 ## About me
