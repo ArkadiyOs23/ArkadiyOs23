@@ -2,18 +2,18 @@
 
 **Financial Analyst | FP&A, Python, SQL**
 
-I work at the intersection of finance and data: financial analysis, data analytics and data engineering. I'm now expanding into AI application development.
+I'm a financial analyst at VTB Group. Most of my work is FP&A, and I automate as much of it as I can with Python and SQL.
 
 ## About me
 
-- **Finance.** At VTB Group I run budget-vs-actual and P&L variance analysis, support budgeting and forecasting, and have built M&A business cases.
-- **Analytics and automation.** I moved five recurring reports to Python and SQL scripts, cutting preparation time from a couple of hours to a few minutes. I measure the impact of business initiatives with A/B tests.
-- **Business analysis.** In a part-time second role, I work on the company's digital products: gathering requirements and writing specifications.
+- **Finance.** I run budget vs. actual and P&L variance analysis, help prepare budgets and forecasts, and have modeled M&A deals (NPV, IRR).
+- **Analytics and automation.** I moved five recurring reports to Python and SQL scripts, so they now take minutes instead of a couple of hours. I also evaluated a new promo mechanic with an A/B test, and the company rolled it out.
+- **Business analysis.** Part-time, I work on the company's digital products, including an OTC bond marketplace and an investment platform. I gather requirements and write specs.
 - **Data engineering.** I build ETL pipelines and data warehouses with PostgreSQL, ClickHouse, Airflow and Docker.
-- **ML and AI.** On my own initiative, I built and deployed ML models that predict overdue receivables (ROC-AUC 0.88 and 0.99). I'm currently learning to build LLM applications, including RAG and answer-quality evaluation.
-- **Education.** Master's student in Big Data Analytics at HSE University.
+- **ML and AI.** On my own initiative I built ML models that predict overdue receivables of securities issuers, and the company uses them (ROC-AUC 0.88 and 0.99). Now I'm learning to build LLM apps: RAG and checking answer quality.
+- **Education.** MSc student in Big Data Analytics at HSE University.
 
-Outside work I travel, do sports and love watching hockey.
+Outside work I travel, work out and watch a lot of hockey.
 
 ## Tools
 
@@ -51,17 +51,17 @@ Outside work I travel, do sports and love watching hockey.
 
 ## Currently working on
 
-- Budget-vs-actual analysis and sales forecast for a retail chain: revenue variance drivers, forecast, dashboard
+- Budget vs. actual analysis for a retail chain: revenue variance drivers, sales forecast and a dashboard
 - Marketplace analytics: unit economics, cohorts, impact of delivery delays on review scores
 - AI assistant for financial reports: answers questions about company reports with source citations (RAG)
 
 <details>
 <summary><b>Education and courses</b></summary>
 
-- HSE University, Faculty of Computer Science — MSc in Big Data Analytics (2026–2028)
-- Financial University under the Government of the Russian Federation — BSc in Applied Informatics, Data Engineering track, with honors (2022–2026)
-- Karpov.courses — Data Analyst specialization
-- Financial University — professional retraining programs: Data Analyst; AI Systems: Neural Networks
+- HSE University, Faculty of Computer Science: MSc in Big Data Analytics (2026–2028)
+- Financial University under the Government of the Russian Federation: BSc in Applied Informatics, Data Engineering track, with honors (2022–2026)
+- Karpov.courses: Data Analyst specialization
+- Financial University: professional retraining in data analysis and neural networks
 
 </details>
 
