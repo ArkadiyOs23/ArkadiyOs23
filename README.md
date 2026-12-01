@@ -69,5 +69,3 @@ Outside work I travel, do sports and love watching hockey.
 
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Mr_Osipov)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:osipovarkadiy1@gmail.com)
-
-Telegram: [@Mr_Osipov](https://t.me/Mr_Osipov) · Email: [osipovarkadiy1@gmail.com](mailto:osipovarkadiy1@gmail.com)
