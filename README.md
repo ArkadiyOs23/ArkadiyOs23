@@ -8,7 +8,7 @@ I'm a financial analyst at VTB Group. Most of my work is FP&A, and I automate as
 - **Analytics and automation.** I moved five recurring reports to Python and SQL scripts, so they now take minutes instead of a couple of hours. I also evaluated a new promo mechanic with an A/B test, and the company rolled it out.
 - **Business analysis.** Part-time, I work on the company's digital products, including an OTC bond marketplace and an investment platform. I gather requirements and write specs.
 - **Data engineering.** I build ETL pipelines and data warehouses with PostgreSQL, ClickHouse, Airflow and Docker.
-- **ML and AI.** On my own initiative I built ML models that predict overdue receivables of securities issuers, and the company uses them (ROC-AUC 0.88 and 0.99). Now I'm learning to build LLM apps: RAG and checking answer quality.
+- **ML and AI.** On my own initiative I built ML models that predict overdue receivables of securities issuers, and the company uses them (ROC-AUC 0.88 for new issuers). Now I'm learning to build LLM apps: RAG and checking answer quality.
 - **Education.** MSc student in Big Data Analytics at HSE University.
 
 Outside work I travel, work out and watch a lot of hockey.
@@ -43,7 +43,7 @@ Outside work I travel, work out and watch a lot of hockey.
 
 | Project | Problem | Stack | Result |
 |---|---|---|---|
-| [emitent_scoring](https://github.com/ArkadiyOs23/emitent_scoring) | Predicting overdue receivables risk for securities issuers from open data | Python, PostgreSQL, LightGBM, Streamlit | ETL from five sources; ROC-AUC 0.88 for new issuers and 0.99 for monitoring |
+| [emitent_scoring](https://github.com/ArkadiyOs23/emitent_scoring) | Predicting overdue receivables risk for securities issuers from open data | Python, PostgreSQL, LightGBM, Streamlit | ETL from five sources; ROC-AUC 0.88 for new issuers |
 | [Bank_Transactions_DWH](https://github.com/ArkadiyOs23/Bank_Transactions_DWH) | Data warehouse for analyzing bank transactions | PostgreSQL, ClickHouse, Airflow, Docker | Star schema, data marts by channel and client, deployed with docker-compose |
 | [Credit_Card_Fraud_Detection](https://github.com/ArkadiyOs23/Credit_Card_Fraud_Detection) | Detecting card fraud on highly imbalanced data | Python, scikit-learn, Jupyter | Compared three models and two feature-selection methods; logistic regression performed best |
 
