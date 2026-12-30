@@ -43,14 +43,14 @@ Outside work I travel, work out and watch a lot of hockey.
 
 | Project | Problem | Stack | Result |
 |---|---|---|---|
+| [olist-marketplace-analytics](https://github.com/ArkadiyOs23/olist-marketplace-analytics) | Repeat purchases, order economics and the effect of late delivery on reviews | SQL (DuckDB), Python, statsmodels | 64% of late orders were reviewed before delivery, and 82% of those scores were bad |
 | [emitent_scoring](https://github.com/ArkadiyOs23/emitent_scoring) | Predicting overdue receivables risk for securities issuers from open data | Python, PostgreSQL, LightGBM, Streamlit | ETL from five sources; ROC-AUC 0.88 for new issuers |
-| [Bank_Transactions_DWH](https://github.com/ArkadiyOs23/Bank_Transactions_DWH) | Data warehouse for analyzing bank transactions | PostgreSQL, ClickHouse, Airflow, Docker | Star schema, data marts by channel and client, deployed with docker-compose |
+| [Bank_Transactions_DWH](https://github.com/ArkadiyOs23/Bank_Transactions_DWH) | Data warehouse for analyzing bank transactions | PostgreSQL, ClickHouse, Python, Docker | Star schema, OLAP queries by channel and client, sample data generator, PostgreSQL setup with Docker Compose |
 | [Credit_Card_Fraud_Detection](https://github.com/ArkadiyOs23/Credit_Card_Fraud_Detection) | Detecting card fraud on highly imbalanced data | Python, scikit-learn, Jupyter | Compared three models and two feature-selection methods; logistic regression performed best |
 
 ## Currently working on
 
 - Budget vs. actual analysis for a retail chain: revenue variance drivers, sales forecast and a dashboard
-- Marketplace analytics: unit economics, cohorts, impact of delivery delays on review scores
 - AI assistant for financial reports: answers questions about company reports with source citations (RAG)
 
 <details>
