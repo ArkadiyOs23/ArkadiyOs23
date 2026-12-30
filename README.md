@@ -46,7 +46,7 @@ Outside work I travel, work out and watch a lot of hockey.
 | [olist-marketplace-analytics](https://github.com/ArkadiyOs23/olist-marketplace-analytics) | Repeat purchases, order economics and the effect of late delivery on reviews | SQL (DuckDB), Python, statsmodels | 64% of late orders were reviewed before delivery, and 82% of those scores were bad |
 | [emitent_scoring](https://github.com/ArkadiyOs23/emitent_scoring) | Predicting overdue receivables risk for securities issuers from open data | Python, PostgreSQL, LightGBM, Streamlit | ETL from five sources; ROC-AUC 0.88 for new issuers |
 | [Bank_Transactions_DWH](https://github.com/ArkadiyOs23/Bank_Transactions_DWH) | Data warehouse for analyzing bank transactions | Airflow, PostgreSQL, ClickHouse, Python, Docker | Monthly Airflow pipeline: cleans CSV files in PostgreSQL, loads ClickHouse, builds two data marts and compares totals in both databases |
-| [Credit_Card_Fraud_Detection](https://github.com/ArkadiyOs23/Credit_Card_Fraud_Detection) | Detecting card fraud on highly imbalanced data | Python, scikit-learn, Jupyter | Compared three models and two feature-selection methods; logistic regression performed best |
+| [Credit_Card_Fraud_Detection](https://github.com/ArkadiyOs23/Credit_Card_Fraud_Detection) | Detecting card fraud on highly imbalanced data | Python, scikit-learn, imbalanced-learn | Logistic regression found 90% of fraud with 0.7% false alarms on a balanced test sample |
 
 ## Currently working on
 
